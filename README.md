@@ -61,6 +61,9 @@ page-level Ship Mode filter.
 *Note: This README describes the project workflow. Actual KPI values and
 findings should be added after the report is completed and validated.*
 
+<img width="1471" height="868" alt="image" src="https://github.com/user-attachments/assets/34548d32-8752-4dc3-97ed-ad756c0b746b" />
+
+
 ## 🧹 Data Preparation
 
 The following transformations are performed in Power Query Editor:
@@ -131,6 +134,8 @@ The report includes four KPI cards:
 
 The four cards are arranged in one row near the top of the report.
 
+<img width="1299" height="170" alt="image" src="https://github.com/user-attachments/assets/464dc9c9-2404-4444-8ab1-15dbd3cf7578" />
+
 ### 📊 Charts
 
   Visual              Axis / Category   Values
@@ -140,6 +145,8 @@ The four cards are arranged in one row near the top of the report.
 
 Both bar charts include data labels and are sorted in descending order
 by value.
+
+<img width="1291" height="283" alt="image" src="https://github.com/user-attachments/assets/c72a779f-ab3e-4b7f-a1c9-4ac30811e88e" />
 
 ### 🎛️ Slicers
 
@@ -151,6 +158,8 @@ Two slicers are included:
 The slicers are placed horizontally below the report header. Their
 interactions are tested to confirm that the report visuals respond as
 expected.
+
+<img width="643" height="303" alt="image" src="https://github.com/user-attachments/assets/cd6e57a5-183a-4242-9133-714ce4c27d8b" />
 
 ### 🔍 Filters
 
@@ -169,6 +178,8 @@ visual and sets the Profit by Region chart to filter. KPI cards are
 configured for cross-highlight or no interaction, as appropriate. The
 interactions are tested by selecting the Technology category and
 observing the other visuals.
+
+
 
 ## 🎨 Report Formatting
 
@@ -194,6 +205,8 @@ The report follows the supplied practical specification:
 Contains the four KPI cards, Sales by Category chart, Profit by Region
 chart, Region and Category slicers, and the configured filters and
 visual interactions.
+
+<img width="1302" height="753" alt="image" src="https://github.com/user-attachments/assets/c3879e27-b6d6-4221-b397-69b2147c2d76" />
 
 **Page 2 --- Order Details**
 
