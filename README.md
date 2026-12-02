@@ -211,6 +211,7 @@ visual interactions.
 **Page 2 --- Order Details**
 
 Contains a table visual showing detailed order data.
+<img width="864" height="707" alt="image" src="https://github.com/user-attachments/assets/020b3c6e-ba59-415b-b522-e02d15c86452" />
 
 ## 🚀 How to Reproduce the Project
 
