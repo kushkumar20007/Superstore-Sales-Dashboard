@@ -278,7 +278,7 @@ KPI values only after checking them in Power BI.
 
 ## 🎥 Video Demonstration
 
-[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](video)
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](https://drive.google.com/file/d/1SwNOoa1vcPzkJGNGT-epvLxPWcYp5_1S/view?usp=sharing)
 ## 👨‍💻 Author
 
 **Kush Kumar**
