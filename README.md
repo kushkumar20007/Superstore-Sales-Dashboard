@@ -196,6 +196,7 @@ The report follows the supplied practical specification:
 -   A second report page containing a detailed order-data table
 -   A professional built-in Power BI theme applied
 
+
 ## 📄 Report Pages
 
 **Page 1 --- Dashboard**
@@ -275,6 +276,9 @@ aggregations, chart labels, slicers, and visual interactions work
 correctly. Add screenshots of the finished report and record the actual
 KPI values only after checking them in Power BI.
 
+## 🎥 Video Demonstration
+
+[![Watch Video](https://img.shields.io/badge/🎥-Watch_Video-red?style=for-the-badge)](video)
 ## 👨‍💻 Author
 
 **Kush Kumar**
