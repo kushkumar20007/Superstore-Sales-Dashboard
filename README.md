@@ -61,7 +61,7 @@ page-level Ship Mode filter.
 *Note: This README describes the project workflow. Actual KPI values and
 findings should be added after the report is completed and validated.*
 
-<img width="1471" height="868" alt="image" src="https://github.com/user-attachments/assets/34548d32-8752-4dc3-97ed-ad756c0b746b" />
+
 
 
 ## 🧹 Data Preparation
@@ -134,7 +134,7 @@ The report includes four KPI cards:
 
 The four cards are arranged in one row near the top of the report.
 
-<img width="1299" height="170" alt="image" src="https://github.com/user-attachments/assets/464dc9c9-2404-4444-8ab1-15dbd3cf7578" />
+
 
 ### 📊 Charts
 
@@ -146,7 +146,7 @@ The four cards are arranged in one row near the top of the report.
 Both bar charts include data labels and are sorted in descending order
 by value.
 
-<img width="1291" height="283" alt="image" src="https://github.com/user-attachments/assets/c72a779f-ab3e-4b7f-a1c9-4ac30811e88e" />
+
 
 ### 🎛️ Slicers
 
@@ -158,8 +158,6 @@ Two slicers are included:
 The slicers are placed horizontally below the report header. Their
 interactions are tested to confirm that the report visuals respond as
 expected.
-
-<img width="643" height="303" alt="image" src="https://github.com/user-attachments/assets/cd6e57a5-183a-4242-9133-714ce4c27d8b" />
 
 ### 🔍 Filters
 
@@ -206,14 +204,13 @@ Contains the four KPI cards, Sales by Category chart, Profit by Region
 chart, Region and Category slicers, and the configured filters and
 visual interactions.
 
-<img width="1161" height="658" alt="image" src="https://github.com/user-attachments/assets/15035be6-58f8-49d0-8e63-9ac01ee2bee3" />
 
 
 
 **Page 2 --- Order Details**
 
 Contains a table visual showing detailed order data.
-<img width="864" height="707" alt="image" src="https://github.com/user-attachments/assets/020b3c6e-ba59-415b-b522-e02d15c86452" />
+
 
 ## 🚀 How to Reproduce the Project
 
