@@ -206,7 +206,8 @@ Contains the four KPI cards, Sales by Category chart, Profit by Region
 chart, Region and Category slicers, and the configured filters and
 visual interactions.
 
-<img width="1316" height="787" alt="image" src="https://github.com/user-attachments/assets/75785568-c9b4-4464-b56e-47317ac95927" />
+<img width="1161" height="658" alt="image" src="https://github.com/user-attachments/assets/15035be6-58f8-49d0-8e63-9ac01ee2bee3" />
+
 
 
 **Page 2 --- Order Details**
